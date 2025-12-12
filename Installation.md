@@ -15,7 +15,9 @@ Includes `EDMCModernOverlay/`, `install_windows.ps1` so you can inspect and run 
 Run from a powershell prompt as `.\install_windows.ps1 -?` for more options.
 
 ### Windows (standalone EXE)
-`EDMCModernOverlay-windows-<version>.exe`. Download the EXE and run it. You will need to accept the "Microsoft Defender SmartScreen prevented an unrecognized app from starting." warning when installing by clicking on "More info..."
+`EDMCModernOverlay-windows-<version>.exe` 
+
+Download the EXE and run it. You will need to accept the "Microsoft Defender SmartScreen prevented an unrecognized app from starting." warning when installing by clicking on "More info..."
 
 ### Linux (distro aware)
 `EDMCModernOverlay-linux-<version>.tar.gz`
