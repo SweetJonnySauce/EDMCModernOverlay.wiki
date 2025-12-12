@@ -5,15 +5,9 @@
 * [[Basic Setup]]
     * [[Discord Server Setup]]
     * [[API Setup]]
-* [[Usage ‐ BGS and TW Tracking]]
-* [[Usage ‐ Colonisation Tracking]]
-    * [[Raven Colonial How ‐ To]]
-* [[Usage ‐ Commander Tracking]]
-* [[Usage ‐ Fleet Carrier Tracking]]
-* [[Overlay]]
-***
-* [[Upgrade]]
+* [[Usage]]
+    * [[Overlay_Controller]]
 * [[Troubleshooting]]
 ***
+* [[APIs]]
 * [[Advanced]]
-* [[API]]
