@@ -1,6 +1,6 @@
 * [[Home]]
 * [[Installation]]
-    * [[Installation FAQs]]
+    * [[Installation_FAQs]]
     * [[Upgrading]]
 * [[Basic Setup]]
     * [[Discord Server Setup]]
