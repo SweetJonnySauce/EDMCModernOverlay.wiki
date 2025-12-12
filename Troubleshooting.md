@@ -22,6 +22,11 @@ Use these steps to gather diagnostics when the overlay misbehaves. EDMC’s own 
 - Enter a comma-separated list of plugin IDs in the exclusion field to keep noisy payload sources out of `overlay-payloads.log`.
 - Gridlines, grid spacing, and payload ID cycling are now regular user controls instead of dev-only toggles, so release builds can use them while troubleshooting layout problems.
 
+## Collecting Environment Info
+- TBD
+- utils/collect_overlay_debug_info.sh
+- utils/collect_scaling_debug.sh
+
 ## Enable overlay dev mode (optional)
 - Run the overlay in DEV mode by updating `version.py` and making sure `__version__` ends with `-dev` (e.g., `0.7.4-dev`), or export `MODERN_OVERLAY_DEV_MODE=1` before launching EDMC. Set `MODERN_OVERLAY_DEV_MODE=0` to force release behaviour.
 - Verify startup: the EDMC log will include `Running Modern Overlay dev build (...)`.
