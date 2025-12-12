@@ -1,0 +1,9 @@
+## Overlay Controller
+- Type `!ovr` in the in-game Comms panel on any channel to launch
+- Change X/Y position via selectors on the screen with "pinning" capabilities (i.e. hug an edge of the screen)
+- Change absolute X/Y values using px or % values
+- Change the anchor point on the group to define where and how it's placed. Anchor points include nw, top, ne, right, se, bottom, sw, left, center.
+- Change justification within the payload (doesn't work on vector based images)
+- A preview window can be expanded with the right arrow (when a widget is not in focus) to see original placement, actual placement, and target.
+
+<img width="1147" height="677" alt="image" src="https://github.com/user-attachments/assets/618f06c2-18da-4bdc-b148-035921f7dcdb" />
