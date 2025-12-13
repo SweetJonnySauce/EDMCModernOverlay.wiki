@@ -10,7 +10,8 @@ EDMC Modern Overlay (packaged as `EDMCModernOverlay`) is a drop-in replacement f
 
 Plugin authors can leverage EDMC Modern Overlay's flexible payload grouping system to precisely control where their overlays appear. By specifying properties like `anchor`, `justify`, and explicit `x`/`y` coordinates in their group definitions, authors can define the placement, alignment, and justification of HUD elements relative to any corner, side, or the center of the screen. The overlay interprets these fields to allow left, right, and center justification, vertical/horizontal anchoring, as well as pixel or percentage-based coordinates for fine-grained positioning—enabling complex, fully-customized HUD layouts for different use cases.
 
-<img width="1957" height="1260" alt="image" src="https://github.com/user-attachments/assets/f17a2a83-1e5c-4556-af65-1053dba38cff" />
+<img width="819" height="523" alt="image" src="https://github.com/user-attachments/assets/60ad5d24-11b3-47cb-9ab1-aa8173479128" />
+
 
 # Key Features
 - Backwards compatibility with [EDMCOverlay](https://github.com/inorton/EDMCOverlay)
