@@ -10,7 +10,7 @@ Grab the latest OS-specific release asset from [GitHub Releases](https://github.
 ### Windows (standalone EXE)
 `EDMCModernOverlay-windows-<version>.exe` 
 
-Download the EXE and run it. You will need to accept the "Microsoft Defender SmartScreen prevented an unrecognized app from starting." warning when installing by clicking on "More info..."
+Download the EXE and run it. You will need to accept the "Microsoft Defender SmartScreen prevented an unrecognized app from starting." warning when installing by clicking on "More info...". This will take you to the next prompt where you choose "Run Anyway".
 
 <img width="525" height="488" alt="image" src="https://github.com/user-attachments/assets/65c2d350-0a0e-43e7-adc7-7d0ee54f0dca" />
 
