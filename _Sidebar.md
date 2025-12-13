@@ -8,4 +8,4 @@
 ***
 * [[APIs]]
 * [[Advanced]]
-    * [[Physical_Clamping.md]]
+    * [[Physical_Clamping]]
