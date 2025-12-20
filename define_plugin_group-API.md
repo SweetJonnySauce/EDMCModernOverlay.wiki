@@ -1,5 +1,3 @@
-# `define_plugin_group` API guide for overlay groupings
-
 `overlay_groupings.json` is the source for Modern Overlay’s plugin-specific behaviour as defined by Plugin Authors. These values can be overridden by CMDRs using the Overlay Controller (stored in `overlay_groupings.user.json`). It powers five things:
 
 1. **Plugin detection** – payloads without a `plugin` field are mapped to the correct owner via `matchingPrefixes`.
