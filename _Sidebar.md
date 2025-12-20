@@ -7,5 +7,6 @@
 * [[Troubleshooting]]
 ***
 * [[APIs]]
+    * [[define_plugin_group-API]]
 * [[Advanced]]
     * [[Physical Clamping]]
