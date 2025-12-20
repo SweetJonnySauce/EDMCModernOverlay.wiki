@@ -6,4 +6,4 @@
 - Change justification within the payload (doesn't work on vector based images)
 - A preview window can be expanded with the right arrow (when a widget is not in focus) to see original placement, actual placement, and target.
 
-<img width="1147" height="625" alt="image" src="https://github.com/user-attachments/assets/618f06c2-18da-4bdc-b148-035921f7dcdb" />
+<img width="1147" height="600" alt="image" src="https://github.com/user-attachments/assets/618f06c2-18da-4bdc-b148-035921f7dcdb" />
