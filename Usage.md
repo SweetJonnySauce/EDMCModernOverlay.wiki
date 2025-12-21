@@ -1,5 +1,5 @@
 ## Everyday workflow
-1. **Enable the plugin in EDMC.** Install the plugin and restart EDMC. In EDMC, open `File → Settings → Plugins`, and navigate to `EDMCModernOverlay` for user settings.
+1. **Enable the plugin in EDMC.** Install the plugin and restart EDMC. In EDMC, open `File → Settings`, and navigate to `EDMCModernOverlay` for user settings.
 2. **Configure the HUD from EDMC.** Go to `File → Settings → EDMCModernOverlay` and adjust:
    - Whether to show the connection status banner in lower left hand corner plus its gutter/margin in pixels.
    - Font scaling bounds for payload text. This sets the min/max size of the normal font on different display sizes. 
