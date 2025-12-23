@@ -4,6 +4,11 @@
 - Elite Dangerous Market Connector installed
 - On Windows, Powershell 3 or greater is required for the Powershell installation option
 
+# Installation Options
+  - [Click here for Windows .EXE installer](#option-1-windows-standalone-EXE)
+  - Click here for Windows Powershell installer script
+  - Click here for Linux installer script
+
 # **Option 1:**  Windows (standalone EXE)
 `EDMCModernOverlay-windows-<version>.exe` 
 
