@@ -5,11 +5,12 @@
 - On Windows, Powershell 3 or greater is required for the Powershell installation option
 
 # Installation Options
-  - [Click here for Windows .EXE installer](#option-1-windows-standalone-EXE)
-  - Click here for Windows Powershell installer script
-  - Click here for Linux installer script
+Chose one of three installation options (details below):
+  - **Option 1:**  Windows (standalone EXE)
+  - **Option 2:** Windows (Powershell script)
+  - **Option 3:** Linux (distro aware)
 
-# **Option 1:**  Windows (standalone EXE)
+## **Option 1:**  Windows (standalone EXE)
 `EDMCModernOverlay-windows-<version>.exe` 
 
 Download the latest `EDMCModernOverlay-windows-<version>.exe` file from Assets at the bottom of the [GitHub Releases](https://github.com/SweetJonnySauce/EDMC-ModernOverlay/releases/latest) section and run it. You will need to accept the "Microsoft Defender SmartScreen prevented an unrecognized app from starting." warning when installing by clicking on "More info...". This will take you to the next prompt where you choose "Run Anyway".
@@ -17,7 +18,7 @@ Download the latest `EDMCModernOverlay-windows-<version>.exe` file from Assets a
 <img width="263" height="244" alt="image" src="https://github.com/user-attachments/assets/65c2d350-0a0e-43e7-adc7-7d0ee54f0dca" />
 
 
-# **Option 2:** Windows (Powershell script)
+## **Option 2:** Windows (Powershell script)
 `EDMCModernOverlay-windows_powershell-<version>.zip`
 
 Download the latest EDMCModernOverlay-windows_powershell-<version>.zip file from Assets at the bottom of the [GitHub Releases](https://github.com/SweetJonnySauce/EDMC-ModernOverlay/releases/latest) section.
@@ -25,7 +26,7 @@ This will include `EDMCModernOverlay/`, `install_windows.ps1` so you can inspect
 
 Run from a powershell prompt as `.\install_windows.ps1 -?` for more options.
 
-# **Option 3:** Linux (distro aware)
+## **Option 3:** Linux (distro aware)
 `EDMCModernOverlay-linux-<version>.tar.gz`
 
 Download the latest `EDMCModernOverlay-linux-<version>.tar.gz` file from Assets at the bottom of the [GitHub Releases](https://github.com/SweetJonnySauce/EDMC-ModernOverlay/releases/latest) section.
