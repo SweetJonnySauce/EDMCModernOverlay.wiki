@@ -10,3 +10,4 @@
     * [[define_plugin_group API]]
 * [[Advanced]]
     * [[Physical Clamping]]
+    * [[Network Connections Disclosure]]
