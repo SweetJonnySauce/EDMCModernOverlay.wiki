@@ -10,6 +10,7 @@
 * [[APIs]]
     * [[define_plugin_group API]]
 * [[Advanced]]
+    * [[Developer FAQs]]
     * [[Physical Clamping]]
     * [[Network Connections Disclosure]]
     * [[Project Layout]]
