@@ -12,3 +12,4 @@
 * [[Advanced]]
     * [[Physical Clamping]]
     * [[Network Connections Disclosure]]
+    * [[Project Layout]]
