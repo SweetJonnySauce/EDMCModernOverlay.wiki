@@ -2,8 +2,7 @@
 
 
 
-## What EDMC plugins is EDMCModernOverlay compatible with?  
-EDMCModernOverlay is compatible with any plugin that is also compatible with EDMC. It's up to that plugin to decide to implement an overlay feature. What is displayed on screen is decided by the other plugins, not by EDMCModernOverlay.
+
 
 
 ## ⚠️ Breaking upgrade notice:*
