@@ -8,7 +8,7 @@
 Chose one of three installation options (details below):
   - **[Option 1](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/Installation#option-1--windows-standalone-exe):**  Windows (standalone EXE)
   - **[Option 2](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/Installation#option-2-windows-powershell-script):** Windows (Powershell script)
-  - **Option 3:** Linux (distro aware)
+  - **[Option 3](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/Installation#option-3-linux-distro-aware):** Linux (distro aware)
 
 ## **Option 1:**  Windows (standalone EXE)
 `EDMCModernOverlay-windows-<version>.exe` 
