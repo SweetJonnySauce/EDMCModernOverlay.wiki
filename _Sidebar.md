@@ -4,6 +4,7 @@
     * [[Upgrading]]
 * [[Usage]]
     * [[Overlay Controller]]
+    * [[Chat Command]]
 * [[FAQs]]
 * [[Troubleshooting]]
 ***
