@@ -1,5 +1,5 @@
 ## Overlay Controller
-- Type `!ovr` (See [Chat Command](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/Chat-Command))in the in-game Comms panel on any channel to launch
+- Type `!ovr` (See [Chat Command](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/Chat-Command)) in the in-game Comms panel on any channel to launch
 - Change X/Y position via selectors on the screen with "pinning" capabilities (i.e. hug an edge of the screen)
 - Change absolute X/Y values using px or % values
 - Change the anchor point on the group to define where and how it's placed. Anchor points include nw, top, ne, right, se, bottom, sw, left, center.
