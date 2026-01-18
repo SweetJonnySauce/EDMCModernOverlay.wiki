@@ -52,8 +52,8 @@ Payload justification is resolved immediately after anchor translations. The ove
 ## Layered configuration (user overrides)
 
 - Defaults ship in `overlay_groupings.json`. User overrides live beside it in `overlay_groupings.user.json` and are never overwritten on upgrade.
-- Merge rules: shipped defaults are the base; user values replace shipped values at the same plugin or `idPrefixGroups.<name>` when present, while any missing keys fall back to shipped defaults; user-only plugins/groups are allowed. You can hide a shipped entry by setting `disabled: true` on the plugin entry (removes the whole plugin from the merged view) or on a specific `idPrefixGroups.<name>` entry (removes just that group).
-- Writes: the controller writes **only** to the user file (diffed against shipped defaults). The public API (`define_plugin_group`) still targets the shipped file so plugin authors can register defaults.
+- Merge rules: shipped defaults are the base; plugins calling `define_plugin_group` override shipped groups; user values replace shipped values at the same plugin or `idPrefixGroups.<name>` when present, while any missing keys fall back to shipped/defined defaults; user-only plugins/groups are allowed. 
+- Writes: the Overlay Controller writes **only** to the user file `overlay_groupings.user.json` (diffed against shipped defaults). The public API (`define_plugin_group`) still targets the shipped file `overlay_groupings.json` so plugin authors can register defaults.
 - Paths: `MODERN_OVERLAY_USER_GROUPINGS_PATH` can point the user file elsewhere (tests/tools). If omitted, the plugin root path above is used. CLI tools still default to the shipped file for writes unless you override via `--groupings-path`.
 - Reload/error handling: the loader watches both shipped/user files; missing user file means “no overrides.” Malformed user JSON is warned and ignored while keeping the last-good merged view.
 - Reset: remove/rename `overlay_groupings.user.json` to fall back to shipped defaults. User-only entries disappear; shipped-only entries return. 
