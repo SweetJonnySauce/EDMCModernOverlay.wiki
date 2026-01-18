@@ -11,7 +11,7 @@ This document explains the current schema, the helper tooling, and the workflows
 
 ## Schema overview
 
-The JSON root is an object keyed by the display name you want shown in the overlay UI. Each entry follows this schema (draft 2020‑12):
+The JSON root is an object keyed by the name of the plugin being grouped. Each entry follows this schema (draft 2020‑12):
 
 ```jsonc
 {
