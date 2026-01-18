@@ -319,4 +319,4 @@ Both utilities require EDMC to have it's Log Level set to `DEBUG` and the "Log i
 | Override parser | `overlay_client/.venv/bin/python -m pytest overlay_client/tests/test_override_grouping.py` | Ensures `overlay_groupings.json` is parsed into runtime grouping metadata correctly (matching, anchors, grouping keys). |
 | Manual sanity | `python3 utils/plugin_group_manager.py` | Exercise the UI, verify anchors/bounds, and ensure new groups behave correctly with live payloads. |
 
-Before shipping new prefixes, capture representative payloads (in EDMC DEBUG mode from the EDMC Logs directory `cat ./EDMCModernOverlay/overlay-payloads.log | grep 'mypluginspec' > mypluginspec.log` and test with `tests/send_overlay_from_log.py`) to verify that Fill mode keeps the new groups rigid. 
+Before shipping new prefixes, capture representative payloads (in EDMC DEBUG mode from the EDMC Logs directory `cat ./EDMCModernOverlay/overlay-payloads.log | grep 'mypluginspec' > mypluginspec.log` and test with `tests/send_overlay_from_log.py`) to verify that the grouping configuration is working as expected.
