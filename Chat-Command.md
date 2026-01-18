@@ -1,4 +1,4 @@
-You can launch the Overlay Controller and control a small set of Overlay settings via the in-game chat.
+You can launch the [Overlay Controller](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/Overlay-Controller) and control a small set of Overlay settings via the in-game chat.
 
 **Command prefix:** configurable (default `!ovr`) in EDMC Settings on the EDMCModernOverlay plugin tab
 
