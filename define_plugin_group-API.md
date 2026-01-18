@@ -302,6 +302,8 @@ The full Plugin Group Manager remains available for exploratory work:
 - Automatically reloads if it notices that `overlay_groupings.json` changed on disk (including API- or CLI-driven updates) and purges payloads that now match a group.
 - Great for vetting Fill-mode anchors with real payloads before copying the values into commits.
 
+Both utilities require EDMC to have it's Log Level set to `DEBUG` and the "Log incoming payuloads to overlay-payloads.log" set to true in EDMCModernOverlay settings
+
 ## Runtime behaviour
 
 - **Prefix casing/uniqueness:** every prefix is stored lowercased. When you assign an `idPrefixes` list to a group, the API removes those prefixes from every other group under the same plugin to avoid ambiguous matches.
