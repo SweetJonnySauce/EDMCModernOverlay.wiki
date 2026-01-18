@@ -9,6 +9,7 @@ You can launch the Overlay Controller and control a small set of Overlay setting
 
 ### Examples
 
+- `!ovr` - open the Overlay Controller
 - `!ovr 50%` - set overlay opacity to 50%
 - `!ovr t` - toggle the overlay on/off
 
