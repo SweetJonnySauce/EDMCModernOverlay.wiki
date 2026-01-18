@@ -9,6 +9,8 @@
 
 This document explains the current schema, the helper tooling, and the workflows we now support.
 
+Calling `define_plugin_group` is only needed once per plugin. A good practice would be to call it at plugin startup to define the groups.
+
 ## Schema overview
 
 The JSON root is an object keyed by the name of the plugin being grouped. Each entry follows this schema (draft 2020‑12):
