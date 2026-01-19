@@ -1,4 +1,3 @@
-## Overlay Controller
 - Type `!ovr` (See [Chat Command](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/Chat-Command)) in the in-game Comms panel on any channel to launch
 
 Top to bottom on the image below:
