@@ -76,8 +76,6 @@ overlay.send_raw({
     ],
 })
 ```
-
-```
 In send_raw for shape="vect", the top‑level color becomes the vector’s base_color. It’s used for all line segments and as the fallback for markers/text. Per‑point vector[i]["color"] only affects that point’s marker and label text. It does not change the line segment colors.
 Colors are parsed by Qt (QColor): named colors or hex (#RRGGBB / #AARRGGBB). Invalid strings fall back to white.
 
