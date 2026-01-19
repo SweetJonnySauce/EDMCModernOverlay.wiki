@@ -13,3 +13,6 @@ The Bioscan Radar found in https://github.com/Silarn/EDMC-BioScan/blob/master/sr
 
 LandingPad from Bgol is a great example of vector images https://github.com/bgol/LandingPad/blob/master/lpads/starport.py
 
+# Markers
+Both Bioscan Radar ( https://github.com/Silarn/EDMC-BioScan/blob/master/src/bio_scan/overlay.py ) and [EDR's](https://github.com/lekeno/edr/tree/master/edr) `navroute_config` in `ingamemsg.py` are excellent implementation of the vect marker
+
