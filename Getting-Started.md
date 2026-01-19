@@ -80,6 +80,9 @@ In send_raw for shape="vect", the top‑level color becomes the vector’s base_
 Colors are parsed by Qt (QColor): named colors or hex (#RRGGBB / #AARRGGBB). Invalid strings fall back to white.
 
 # Define a Plugin Group
+>⚠️ `define_plugin_group` is not compatible with other overlays (EDMCOverlay, edmcoverlay2, etc). If you implement this, make sure to wrap it in a try/catch block and handle the error.
+
+See the [FAQ](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/Developer-FAQs#what-is-a-plugin-group-and-why-do-i-want-to-define-it) and [API](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/define_plugin_group-API) wiki for more information.
 
 ```python
 
