@@ -49,6 +49,21 @@ overlay.send_message(
     size="normal",
 )
 ```
+# Send a rectangle shape
+```
+overlay.send_shape(
+    shapeid="myplugin-box",
+    shape="rect",
+    color="white",
+    fill="#4000ff00",  # or "none" for no fill
+    x=100,
+    y=100,
+    w=200,
+    h=80,
+    ttl=5,
+)
+```
+
 # FAQs
 
 ## What should I use for `msgid`?
