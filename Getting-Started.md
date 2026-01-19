@@ -62,8 +62,11 @@ EDMCModernOverlay allows for the grouping of payloads to facilitate placement in
 
 Plugin groups only need to be defined once per plugin and in fact, EDMCModernOverlay ships with several pre-built plugin groups. The recommended good practice is to set your groups via `define_plugin_group` when the plugin starts.
 
+>⚠️ `define_plugin_group` is not compatible with other overlays (EDMCOverlay, edmcoverlay2, etc). If you implement this, make sure to wrap it in a try/catch block and handle the error.
+
 For graphics (typically built using vectors), plugin groups are also needed to make sure the image is scaled uniformly. Without groups, you'll get some pretty interesting results. Here's LandingPad without a defined Plugin Group...
 <img width="357" height="307" alt="image" src="https://github.com/user-attachments/assets/3776499b-58ee-4395-a0ff-98943082f6d5" />
 
-
+## How do I add emojis to my text?
+Coming soon (the wiki, not the feature. That's already here)
 
