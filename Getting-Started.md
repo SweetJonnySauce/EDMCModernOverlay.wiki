@@ -38,7 +38,7 @@ Send a clear for the same `msgid` when the overlay should remove it.
 overlay.send_raw({"id": "myplugin-hello"})
 ```
 Or send a empty text string or ttl=0 (expire now)
-```
+```python
 overlay.send_message(
     msgid="myplugin-hello",
     text="",
@@ -50,7 +50,7 @@ overlay.send_message(
 )
 ```
 # Send a rectangle shape
-```
+```python
 overlay.send_shape(
     shapeid="myplugin-box",
     shape="rect",
