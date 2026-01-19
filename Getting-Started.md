@@ -63,6 +63,23 @@ overlay.send_shape(
     ttl=5,
 )
 ```
+# Send a vector image
+```python
+overlay.send_raw({
+    "id": "myplugin-arrow",
+    "shape": "vect",
+    "color": "#00ffff",
+    "ttl": 5,
+    "vector": [
+        {"x": 100, "y": 100, "color": "#00ffff", "marker": "circle", "text": "Start"},
+        {"x": 200, "y": 140, "color": "#00ffff"},
+    ],
+})
+```
+
+```
+In send_raw for shape="vect", the top‑level color becomes the vector’s base_color. It’s used for all line segments and as the fallback for markers/text. Per‑point vector[i]["color"] only affects that point’s marker and label text. It does not change the line segment colors.
+Colors are parsed by Qt (QColor): named colors or hex (#RRGGBB / #AARRGGBB). Invalid strings fall back to white.
 
 # FAQs
 
