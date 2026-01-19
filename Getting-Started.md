@@ -58,7 +58,11 @@ Use a stable, lowercase prefix for your plugin, then a semantic suffix for the w
 You can add `\n` to your message to get a newline. However, many plugin developers manage multiple lines by handling each line individually. The latter is the preferred approach.
 
 ## What is a plugin group and why do I want to define it?
-EDMCModernOverlay allows for the grouping of payloads to facilitate placement in the game window and other features such as text justification and background colors. These groupings are defined by the `msgid` prefixes. For graphics (typically built using vectors), plugin groups are also needed to make sure the image is scaled uniformly. Without it, you'll get some pretty interesting results. Here's LandingPad without a Plugin Group...
+EDMCModernOverlay allows for the grouping of payloads to facilitate placement in the game window and other features such as text justification and background colors. These groupings are defined by the `msgid` prefixes. 
+
+Plugin groups only need to be defined once per plugin and in fact, EDMCModernOverlay ships with several pre-built plugin groups. The recommended good practice is to set your groups via `define_plugin_group` when the plugin starts.
+
+For graphics (typically built using vectors), plugin groups are also needed to make sure the image is scaled uniformly. Without groups, you'll get some pretty interesting results. Here's LandingPad without a defined Plugin Group...
 <img width="357" height="307" alt="image" src="https://github.com/user-attachments/assets/3776499b-58ee-4395-a0ff-98943082f6d5" />
 
 
