@@ -84,14 +84,23 @@ Colors are parsed by Qt (QColor): named colors or hex (#RRGGBB / #AARRGGBB). Inv
 Vector Markers (Circle + Cross)
 Modern Overlay only renders two marker types on vector points: circle and cross (case-insensitive). Any other value is ignored (no marker drawn). Markers are set per-point on shape: "vect" payloads.
 ```python
-{
-  "type": "vect",
-  "base_color": "#80d0ff",
-  "points": [
-    { "x": 100, "y": 100, "marker": "circle", "text": "Alpha" },
-    { "x": 200, "y": 160, "marker": "cross", "text": "Bravo" }
-  ]
-}
+from overlay_plugin.overlay_api import send_overlay_message
+
+send_overlay_message(
+    {
+        "event": "LegacyOverlay",
+        "type": "shape",
+        "shape": "vect",
+        "id": "marker-demo",
+        "color": "#80d0ff",
+        "ttl": 10,
+        "vector": [
+            {"x": 100, "y": 100, "marker": "circle", "color": "#80d0ff", "text": "Alpha"},
+            {"x": 200, "y": 160, "marker": "cross", "color": "#ffcc00", "text": "Bravo"},
+        ],
+    }
+)
+
 ```
 "circle" produces a filled dot as seen on EDR Navroute and the "cross" marker produces an X as seen on Bioscan Radar. By default, all marker labels are to the right and below the marker. With EDMCModernOverlay, you can adjust the vertical placement of the label to be above or in-line with the marker by setting the `marker_label_position` property for the plugin group in `define_plugin_groups` (described below)
 
