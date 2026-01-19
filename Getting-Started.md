@@ -84,14 +84,11 @@ Colors are parsed by Qt (QColor): named colors or hex (#RRGGBB / #AARRGGBB). Inv
 Vector Markers (Circle + Cross)
 Modern Overlay only renders two marker types on vector points: circle and cross (case-insensitive). Any other value is ignored (no marker drawn). Markers are set per-point on shape: "vect" payloads.
 ```python
-from overlay_plugin.overlay_api import send_overlay_message
 
-send_overlay_message(
+overlay.send_raw(
     {
-        "event": "LegacyOverlay",
-        "type": "shape",
-        "shape": "vect",
         "id": "marker-demo",
+        "shape": "vect",
         "color": "#80d0ff",
         "ttl": 10,
         "vector": [
