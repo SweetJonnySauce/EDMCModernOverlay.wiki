@@ -78,3 +78,27 @@ overlay.send_raw({
 ```
 In send_raw for shape="vect", the top‑level color becomes the vector’s base_color. It’s used for all line segments and as the fallback for markers/text. Per‑point vector[i]["color"] only affects that point’s marker and label text. It does not change the line segment colors.
 Colors are parsed by Qt (QColor): named colors or hex (#RRGGBB / #AARRGGBB). Invalid strings fall back to white.
+
+# Define a Plugin Group
+
+```python
+
+from overlay_plugin.overlay_api import define_plugin_group, PluginGroupingError
+
+try:
+    define_plugin_group(
+        plugin_group="MyPlugin",
+        matching_prefixes=["myplugin-"],
+        id_prefix_group="alerts",
+        id_prefixes=["myplugin-alert-"],
+        id_prefix_group_anchor="ne",
+        marker_label_position="below",
+        controller_preview_box_mode="last",
+        background_color="#1A1A1ACC",
+        background_border_color="red",
+        background_border_width=2,
+    )
+except PluginGroupingError as exc:
+    # Modern Overlay is offline, a legacy overlay is being used, or the payload was invalid
+    print(f"Could not register grouping: {exc}")
+```
