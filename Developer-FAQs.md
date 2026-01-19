@@ -26,7 +26,8 @@ No. If you want to do more complex objects, use send_raw and vect images.
 Just include the actual Unicode emoji in the text you send; Modern Overlay is Unicode‑safe end‑to‑end (i.e. `text="Mission logged 📝"`). If you prefer escape names in Python, use N{...} in a normal string (not a raw string). 
 
 ## What's the size different for the named font sizes?
-Normal is 12 pixels and the difference between other named sizes (font step) is about 4 pixels in the legacy overlays. In EDMCModernOverlay font step is CMDR configurable.
+Normal is 12 pixels and the difference between other named sizes (font step) is about 4 pixels in the legacy overlays. In EDMCModernOverlay font step defaults to 4 and is CMDR configurable in settings.
+
 <img width="353" height="214" alt="image" src="https://github.com/user-attachments/assets/bb10d9c9-6fe9-4a61-8e8a-fe40db3783ab" />
 
 
