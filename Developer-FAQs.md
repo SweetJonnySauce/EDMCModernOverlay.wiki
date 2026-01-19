@@ -14,6 +14,9 @@ Plugin groups only need to be defined once per plugin and in fact, EDMCModernOve
 For graphics (typically built using vectors), plugin groups are also needed to make sure the image is scaled uniformly. Without groups, you'll get some pretty interesting results. Here's LandingPad without a defined Plugin Group...
 <img width="357" height="307" alt="image" src="https://github.com/user-attachments/assets/3776499b-58ee-4395-a0ff-98943082f6d5" />
 
+## Can I add my plugin group to `overlay_groupings.json` and submit it for a PR?
+You can, but I encourage you to implement it via `define_plugin_group` instead. That gives you total control over how your overlay is grouped.
+
 ## Where is the X/Y relative to my text string?
 The X/Y position is the upper left point of the text string.
 
