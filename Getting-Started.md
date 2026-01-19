@@ -1,0 +1,54 @@
+Short quickstart for EDMC plugin authors who want to draw overlays using EDMCModernOverlay
+
+Overlays are drawn on a canonical 1280 x 960 window. EDMCModernOverlay handles all the scaling for different monitor and window sizes.
+
+## Send your first payload
+EDMCModernOverlay keeps the legacy `edmcoverlay` interface so existing plugins keep working. 
+
+```python
+import edmcoverlay
+
+overlay = edmcoverlay.Overlay()
+overlay.send_message(
+    msgid="myplugin-hello",
+    text="Hello, overlay!",
+    color="white",
+    x=20,
+    y=20,
+    ttl=5,
+    size="normal",
+)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| `msgid` | str | Unique payload ID (used to update/replace the same item). |
+| `text` | str | Message text to render. |
+| `color` | str | Text color name or hex string. |
+| `x` | int | X position in the canonical 1280×960 window. |
+| `y` | int | Y position in the canonical 1280×960 window. |
+| `ttl` | int | Seconds before auto-clear; default is `4`. |
+| `size` | str | Font preset name: `small`, `normal`, `large`, or `huge` (case-insensitive); default is `normal`. |
+
+
+## Clear a message
+Send a clear for the same `msgid` when the overlay should remove it.
+
+```python
+overlay.send_raw({"id": "myplugin-hello"})
+```
+Or send a empty text string or ttl=0 (expire now)
+```
+overlay.send_message(
+    msgid="myplugin-hello",
+    text="",
+    color="white",
+    x=0,
+    y=0,
+    ttl=0,
+    size="normal",
+)
+```
+
+### What should I use for `msgid`?
+Use a stable, lowercase prefix for your plugin, then a semantic suffix for the widget or slot, and finally any sort of unique identifier you may need  e.g. `myplugin-status-01`, `myplugin-alert-1`, `myplugin-dockhint-msg`. Keep it stable across updates so you can replace/clear the same item reliably.
