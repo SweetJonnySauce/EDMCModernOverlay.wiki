@@ -99,7 +99,7 @@ overlay.send_raw(
 )
 
 ```
-"circle" produces a filled dot as seen on EDR Navroute and the "cross" marker produces an X as seen on Bioscan Radar. By default, all marker labels are to the right and below the marker. With EDMCModernOverlay, you can adjust the vertical placement of the label to be above or in-line with the marker by setting the `marker_label_position` property for the plugin group in `define_plugin_groups` (described below)
+X/Y is the center point of the marker. The "circle" marker produces a filled dot as seen on EDR Navroute and the "cross" marker produces an X as seen on Bioscan Radar. By default, all marker labels are to the right and below the marker. With EDMCModernOverlay, you can adjust the vertical placement of the label to be above or in-line with the marker by setting the `marker_label_position` property for the plugin group in `define_plugin_groups` (described below)
 
 
 
