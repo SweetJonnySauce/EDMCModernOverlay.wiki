@@ -79,6 +79,24 @@ overlay.send_raw({
 In send_raw for shape="vect", the top‑level color becomes the vector’s base_color. It’s used for all line segments and as the fallback for markers/text. Per‑point vector[i]["color"] only affects that point’s marker and label text. It does not change the line segment colors.
 Colors are parsed by Qt (QColor): named colors or hex (#RRGGBB / #AARRGGBB). Invalid strings fall back to white.
 
+# Add marker images to your payloads
+
+Vector Markers (Circle + Cross)
+Modern Overlay only renders two marker types on vector points: circle and cross (case-insensitive). Any other value is ignored (no marker drawn). Markers are set per-point on shape: "vect" payloads.
+```python
+{
+  "type": "vect",
+  "base_color": "#80d0ff",
+  "points": [
+    { "x": 100, "y": 100, "marker": "circle", "text": "Alpha" },
+    { "x": 200, "y": 160, "marker": "cross", "text": "Bravo" }
+  ]
+}
+```
+"circle" produces a filled dot as seen on EDR Navroute and the "cross" marker produces an X as seen on Bioscan Radar.
+
+
+
 # Define a Plugin Group
 >⚠️ `define_plugin_group` is not compatible with other overlays (EDMCOverlay, edmcoverlay2, etc). If you implement this, make sure to wrap it in a try/catch block and handle the error.
 
