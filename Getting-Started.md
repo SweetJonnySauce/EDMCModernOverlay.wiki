@@ -52,3 +52,6 @@ overlay.send_message(
 
 ### What should I use for `msgid`?
 Use a stable, lowercase prefix for your plugin, then a semantic suffix for the widget or slot, and finally any sort of unique identifier you may need  e.g. `myplugin-status-01`, `myplugin-alert-1`, `myplugin-dockhint-msg`. Keep it stable across updates so you can replace/clear the same item reliably.
+
+### How do I handle multiple lines of text?
+You can add `\n` to your message to get a newline. However, many plugin developers manage multiple lines by handling each line individually. The latter is the preferred approach.
