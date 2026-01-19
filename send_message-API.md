@@ -54,7 +54,7 @@ Legacy payloads always target a 1280x960 virtual canvas. Modern Overlay remaps t
 - `x=640` is the horizontal midpoint.
 - `x=1280, y=960` is the bottom-right.
 
-If you need a message to follow a group anchor or justification, pair your IDs with `define_plugin_group` and anchor that prefix (see `docs/define_plugin_group-API.md`).
+If you need a message to follow a group anchor or justification, pair your IDs with `define_plugin_group` and anchor that prefix (see [`define_plugin_group-API`](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/define_plugin_group-API)).
 
 ## Examples
 
