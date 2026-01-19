@@ -8,10 +8,11 @@
 * [[FAQs]]
 * [[Troubleshooting]]
 ***
+* [[Developing Plugins]]
+    * [[Getting Started]]
 * [[APIs]]
     * [[define_plugin_group API]]
 * [[Advanced]]
-    * [[Getting Started]]
     * [[Developer FAQs]]
     * [[Physical Clamping]]
     * [[Network Connections Disclosure]]
