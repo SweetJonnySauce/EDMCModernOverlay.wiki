@@ -11,6 +11,7 @@
 * [[Developing Plugins]]
     * [[Getting Started]]
     * [[Developer FAQs]]
+    * [[Examples]]
 * [[APIs]]
     * [[define_plugin_group API]]
 * [[Advanced]]
