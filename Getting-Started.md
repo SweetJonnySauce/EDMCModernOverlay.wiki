@@ -100,6 +100,9 @@ For graphics (typically built using vectors), plugin groups are also needed to m
 ## Where is the X/Y relative to my text string?
 The X/Y position is the upper left point of the text string.
 
+## Are any other shapes aside from rectangles supported?
+No. If you want to do more complex objects, use send_raw and vect images.
+
 ## How do I add emojis to my text?
-Coming soon (the wiki, not the feature. That's already here)
+Just include the actual Unicode emoji in the text you send; Modern Overlay is Unicode‑safe end‑to‑end (i.e. `text="Mission logged 📝"`). If you prefer escape names in Python, use N{...} in a normal string (not a raw string). 
 
