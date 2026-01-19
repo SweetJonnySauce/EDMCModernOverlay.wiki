@@ -10,10 +10,11 @@
 ***
 * [[Developing Plugins]]
     * [[Getting Started]]
+    * [[Developer FAQs]]
 * [[APIs]]
     * [[define_plugin_group API]]
 * [[Advanced]]
-    * [[Developer FAQs]]
+    * [[Advanced FAQs]]
     * [[Physical Clamping]]
     * [[Network Connections Disclosure]]
     * [[Project Layout]]
