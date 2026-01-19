@@ -7,4 +7,4 @@
 - Add a background to the overlay plugin group for better readability. Allows for transparency settings.
 - A preview window can be expanded with the right arrow (when a widget is not in focus) to see original placement, actual placement, and target.
 
-<img width="595" height="377" alt="image" src="https://github.com/user-attachments/assets/5dc5c90a-9f05-4b86-9765-40c56311f607" />
+<img width="893" height="566" alt="image" src="https://github.com/user-attachments/assets/5dc5c90a-9f05-4b86-9765-40c56311f607" />
