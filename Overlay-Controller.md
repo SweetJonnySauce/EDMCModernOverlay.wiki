@@ -1,4 +1,4 @@
-- Type `!ovr` (See [Chat Command](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/Chat-Command)) in the in-game Comms panel on any channel to launch
+Launch the Overlay Controller by typing `!ovr` (See [Chat Command](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/Chat-Command)) in the in-game Comms panel on any channel.
 
 Top to bottom on the image below:
   - Select a Plugin Group to manage in the drop down
