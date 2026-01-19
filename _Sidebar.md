@@ -13,6 +13,7 @@
     * [[Developer FAQs]]
     * [[Examples]]
 * [[APIs]]
+    * [[send_message API]]
     * [[define_plugin_group API]]
 * [[Advanced]]
     * [[Advanced FAQs]]
