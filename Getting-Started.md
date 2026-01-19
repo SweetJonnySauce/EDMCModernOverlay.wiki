@@ -2,7 +2,7 @@ Short quickstart for EDMC plugin authors who want to draw overlays using EDMCMod
 
 Overlays consist of text or simple graphical objects called payloads. Payloads are drawn on a canonical 1280 x 960 window. EDMCModernOverlay handles all the scaling for different monitor and window sizes.
 
-# Send your first payload
+# Send your first text payload
 EDMCModernOverlay keeps the legacy `edmcoverlay` interface so existing plugins keep working. 
 
 ```python
