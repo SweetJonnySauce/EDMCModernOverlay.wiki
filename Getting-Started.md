@@ -2,7 +2,7 @@ Short quickstart for EDMC plugin authors who want to draw overlays using EDMCMod
 
 Overlays are drawn on a canonical 1280 x 960 window. EDMCModernOverlay handles all the scaling for different monitor and window sizes.
 
-## Send your first payload
+# Send your first payload
 EDMCModernOverlay keeps the legacy `edmcoverlay` interface so existing plugins keep working. 
 
 ```python
@@ -31,7 +31,7 @@ overlay.send_message(
 | `size` | str | Font preset name: `small`, `normal`, `large`, or `huge` (case-insensitive); default is `normal`. |
 
 
-## Clear a message
+# Clear a message
 Send a clear for the same `msgid` when the overlay should remove it.
 
 ```python
@@ -49,12 +49,12 @@ overlay.send_message(
     size="normal",
 )
 ```
-## FAQs
+# FAQs
 
-### What should I use for `msgid`?
+## What should I use for `msgid`?
 Use a stable, lowercase prefix for your plugin, then a semantic suffix for the widget or slot, and finally any sort of unique identifier you may need  e.g. `myplugin-status-01`, `myplugin-alert-1`, `myplugin-dockhint-msg`. Keep it stable across updates so you can replace/clear the same item reliably. Using this naming structure is important for defining plugin groups.
 
-### How do I handle multiple lines of text?
+## How do I handle multiple lines of text?
 You can add `\n` to your message to get a newline. However, many plugin developers manage multiple lines by handling each line individually. The latter is the preferred approach.
 
-### What is a plugin group and why do I want to define it?
+## What is a plugin group and why do I want to define it?
