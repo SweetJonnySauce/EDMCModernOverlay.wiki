@@ -1,5 +1,3 @@
-# Troubleshooting Modern Overlay
-
 ## How to test that the overlay is working
 1. In EDMC, go to the EDMCModernOverlay settings (File > Settings > EDMCModernOverlay)
 1. Press the **Test Overlay** button
