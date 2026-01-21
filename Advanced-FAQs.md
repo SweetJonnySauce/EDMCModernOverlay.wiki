@@ -1,5 +1,5 @@
 ## Does the plug in follow EDMC guidelines for good plugin development?
-Yes, and they are re-validated with each major change to funcationality. The following best practices are checked for:
+Yes, and they are re-validated with each major change to functionality. The following best practices are checked for:
 
 - Implements the documented EDMC hooks (`plugin_start3`, `plugin_stop`, `plugin_prefs`, `prefs_changed`, `journal_entry`); `plugin_app` explicitly returns `None`, so the Tk main thread stays idle.
 - Long-running work stays off the Tk thread. `WebSocketBroadcaster` runs on a daemon thread with its own asyncio loop, `OverlayWatchdog` supervises the client on another daemon thread, and `plugin_stop()` stops both and removes `port.json`.
