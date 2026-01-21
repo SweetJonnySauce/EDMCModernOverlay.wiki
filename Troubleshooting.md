@@ -4,7 +4,7 @@
 1. Return focus to the game window
 1. Verify you see the test overlay in the middle of the screen
 
-## Gathering diagnostics
+# Gathering diagnostics
 
 Use these steps to gather diagnostics when the overlay misbehaves. EDMC’s own DEBUG log level drives the EDMC Modern Overlay logger (plugin, client, controller, payload mirror) so a single toggle unlocks full verbosity. Dev mode remains the gate for UI development helpers. Dev mode forces the same DEBUG logging behaviour even if EDMC stays at INFO/WARN.
 
