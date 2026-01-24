@@ -23,3 +23,8 @@ That's expected under certain conditions. EDMCModernOverlay populates the cache 
 
 ## I reset the Overlay Controller cache and now there's nothing in the Overlay Controller drop down box!
 See the FAQ "How come I don't see the plugin I installed in the Overlay Controller drop down box?"
+
+## Can I launch the Overlay Controller via a button on my controller or via an in-game control option?
+In short, no. It is something I want to be able to implement but would require the plugin to intercept keyboard and controller input globally. A core tenet of the plugin is to be cross-platform compatible and Wayland on Linux would block this behavior. It is possible that this may be implemented as an Experimental feature in the future (where I'm ok with not having cross platform compatibility).
+
+One work-around is to set an Elite Dangerous hotkey/keybind to enter chat mode in-game. In Elite Dangerous, go to Options > Controls > Ship Controls > Mode Switches > Quick Comm to set the hotkey/keybind. From there, for example, if you use a Quick Comm key of `x` then you could conceivably launch the controller using a keyboard macro that sends `x !ovr` that is bound to a key or control pad button.
