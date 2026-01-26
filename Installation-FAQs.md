@@ -12,6 +12,12 @@ EDMC Modern Overlay requires Python 3.10 or greater and the Windows installer wa
 1. Enter `python -c "import sys; print(sys.version); sys.exit(0 if sys.version_info >= (3,10) else 1)" & echo ExitCode=%ERRORLEVEL%`
 You should get a `0` in response if you have the correct version of Python installed.
 
+Now verify that Python is available in your $PATH. In the same cmd window type:
+`where python`
+You should get back the location of where Python is installed.
+
+If these steps fail or give you an error, you'll need to correct the issue before you install EDMC Modern Overlay
+
 ## EUROCAPS.ttf: 
 The install asks you to confirm you have a license to install EUROCAPS.ttf. [Why do I need a license for EUROCAPS.ttf?](docs/FAQ.md#why-do-i-need-a-license-for-eurocapsttf)
 
