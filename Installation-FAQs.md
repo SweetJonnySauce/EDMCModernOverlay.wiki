@@ -9,8 +9,10 @@ All installations require the overlay client to have its own python environment.
 EDMC Modern Overlay requires Python 3.10 or greater and the Windows installer was not able to validate that it has access to this dependency. You can check what version you're running by following these steps:
 1. Hit Win+R
 1. Type `cmd` and hit Enter
-1. Enter `python -c "import sys; print(sys.version); sys.exit(0 if sys.version_info >= (3,10) else 1)" & echo ExitCode=%ERRORLEVEL%`
-You should get a `0` in response if you have the correct version of Python installed.
+1. Enter the following. You should get a `0` in response if you have the correct version of Python installed.
+```
+python -c "import sys; print(sys.version); sys.exit(0 if sys.version_info >= (3,10) else 1)" & echo ExitCode=%ERRORLEVEL%
+```
 
 Now verify that Python is available in your $PATH. In the same cmd window type:
 `where python`
