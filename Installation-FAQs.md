@@ -13,14 +13,16 @@ EDMC Modern Overlay requires Python 3.10 or greater and the Windows installer wa
     ```
     python -c "import sys; print(sys.version); sys.exit(0 if sys.version_info >= (3,10) else 1)" & echo ExitCode=%ERRORLEVEL%
     ```
-1. Alternatively, you could try
+1. Alternatively, if it doesn't recognize "python", you could try
     ```
     py -3-c "import sys; print(sys.version); sys.exit(0 if sys.version_info >= (3,10) else 1)" & echo ExitCode=%ERRORLEVEL%
     ```
 
-Now verify that Python is available in your $PATH. In the same cmd window type:
-`where python`
-You should get back the location of where Python is installed.
+Now verify that Python is available in your $PATH. In the same cmd window type the following. You should get back the location of where Python is installed.
+``` 
+where python
+```
+
 
 If these steps fail or give you an error, you'll need to correct the issue before you install EDMC Modern Overlay
 
