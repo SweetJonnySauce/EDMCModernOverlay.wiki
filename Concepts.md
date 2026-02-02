@@ -19,6 +19,9 @@ Plugin Groups is an EDMCModernOverlay concept and is not available on legacy Ove
 Plugin Groups exist to handle everything from automatic scaling of Payloads (especially vector images) to providing a target used to set User Configurations
 
 ## How are Plugin Groups configured?
+First off, Plugin Groups is unique to EDMCModernOverlay. There is no concept of a Plugin Group with legacy Overlays. With EDMCModernOverlay there are two types of configurations you will want to be aware of:
+   1) Plugin defined configurations made by calling `define_plugin_group` at time of Plugin start-up
+   1) User (CMDR) defined configurations made at run time using the Overlay Controller
 
 # Terms
 
