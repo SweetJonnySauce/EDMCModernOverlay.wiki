@@ -12,6 +12,7 @@
 Advanced
 * [[Developing Plugins]]
     * [[Getting Started]]
+    * [[Concepts]]
     * [[Developer FAQs]]
     * [[Examples]]
 * [[APIs]]
