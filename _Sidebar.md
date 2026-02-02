@@ -1,3 +1,4 @@
+### CMDRs Section
 * [[Home]]
 * [[Installation]]
     * [[Installation FAQs]]
@@ -9,7 +10,7 @@
 * [[FAQs]]
 * [[Troubleshooting]]
 ***
-Advanced
+### Plugin Developers Section
 * [[Developing Plugins]]
     * [[Concepts]]
     * [[Getting Started]]
