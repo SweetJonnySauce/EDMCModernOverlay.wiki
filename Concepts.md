@@ -31,6 +31,9 @@ The acronym for EDMarketConnector.
 ## Overlay
 An EDMC plugin that handles the undifferentiated heavy lifting of displaying Payloads on-screen. EDMCModernOverlay, edmcoverlay, and edmcoverlay2 are examples of Overlay plugins.
 
+## Overlay Controller
+An "in game" real-time configuration utility that CMDRs can use to configure Plugin Groups without having to manually touch configuration files or individual Plugin settings.
+
 ## Payloads
 An atomic message or shape that is sent to an Overlay to be displayed on screen. As of the writing of this wiki the types of Payloads available are text messages (`send_message`), rectangular shapes (`send_shape`), and vector images (`send_raw`)
 
