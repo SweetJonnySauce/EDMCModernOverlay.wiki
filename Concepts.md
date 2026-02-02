@@ -7,8 +7,14 @@ In this wiki, we will cover some Overlay concepts to help you build your mental 
 At a high level, EDMCModernOverlay is a plugin for EDMC. By itself, EDMCModernOverlay doesn't do anything to enrich the game experience. It does however act as a conduit for other Plugins to display on-screen messages (called Payloads). Without EDMCModernOverlay (or a legacy overlay), Plugins would need to handle any sort of on-screen display directly in their respective codebases.
 
 ## How are Payloads configured
-Payloads are configured by the sending Plugin. Typically the Plugin developer will define at least X/Y placement, color, size, Time To Live (TTL), and information to display. 
+Payloads are solely configured by the sending Plugin. Typically the Plugin developer will define at least Payload Name, X/Y placement, color, size, Time To Live (TTL), and information to display. 
 
+## How do Payloads relate to Plugin Groups?
+Plugin Groups is an EDMCModernOverlay concept and is not available on legacy Overlays. A Plugin Group is comprised of multiple payloads typed by the prefix of the Payload Name. For example, take the Payload Name `bgstally-msg-tick-0`. Breaking this down by prefixes, we have the following:
+
+  - `bgstally-`: All Payloads with this Prefix belong to the Plugin "BGS-Tally"
+  - `bgstally-msg-tick-`: All Payloads with this Prefix belong to the Plugin Group "BGS-Tally Tick" 
+  - `bgstally-msg-tick-0`: This is one Payload, potentially among many, within the Plugin Group "BGS-Tally Tick"
 
 
 # Terms
@@ -22,5 +28,10 @@ An EDMC plugin that handles the undifferentiated heavy lifting of displaying Pay
 ## Payloads
 An atomic message or shape that is sent to an Overlay to be displayed on screen. As of the writing of this wiki the types of Payloads available are text messages (`send_message`), rectangular shapes (`send_shape`), and vector images (`send_raw`)
 
+## Payload Name
+Every Payload sent to the Overlay has a name. Plugins can then reference this name in subsequent Payloads to change what is being displayed or to clear the information being sent from the screen (either by sending a null string "" or a TTL of 0. EDMCModernOverlay provides advanced capabilities beyond what the legacy overlays provide by grouping like Payload Names. 
+
 ## Plugins
 Any plugin other than the Overlay that sends Payloads to be displayed on-screen.
+
+## Plugin Groups
