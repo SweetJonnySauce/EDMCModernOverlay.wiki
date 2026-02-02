@@ -44,7 +44,7 @@ Every Payload sent to the Overlay has a name (`msgid` in the API calls). Plugins
 Any plugin other than the Overlay that sends Payloads to be displayed on-screen.
 
 ## Plugin Defined Configurations
-Configurations made for a Plugin Group via an API call to `define_plugin_group`. These are stored in `overlay_groupings.json`. Only Plugin Developers need to worry about these configurations. 
+Configurations made for a Plugin Group via an API call to `define_plugin_group`. These are stored in `overlay_groupings.json`. Only Plugin Developers need to worry about these configurations. If the Plugin Developer decides to manually update `overlay_groupings.json`, they will need to open up a PR against EDMCModernOverlay to make sure their configurations are shipped with the next release of the Overlay.
 
 ## Plugin Groups
 A Plugin Group is a named grouping of Payloads as defined by Prefix Names
