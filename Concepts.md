@@ -16,6 +16,7 @@ Plugin Groups is an EDMCModernOverlay concept and is not available on legacy Ove
   - `bgstally-msg-tick-`: All Payloads with this Prefix belong to the Plugin Group "BGS-Tally Tick" 
   - `bgstally-msg-tick-0`: This is one Payload, potentially among many, within the Plugin Group "BGS-Tally Tick"
 
+Plugin Groups exist to handle everything from automatic scaling of Payloads (especially vector images) to providing a target used to set User Configurations
 
 # Terms
 
