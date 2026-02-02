@@ -18,6 +18,8 @@ Plugin Groups is an EDMCModernOverlay concept and is not available on legacy Ove
 
 Plugin Groups exist to handle everything from automatic scaling of Payloads (especially vector images) to providing a target used to set User Configurations
 
+## How are Plugin Groups configured?
+
 # Terms
 
 ## EDMC
