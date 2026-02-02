@@ -9,6 +9,7 @@
 * [[FAQs]]
 * [[Troubleshooting]]
 ***
+Advanced
 * [[Developing Plugins]]
     * [[Getting Started]]
     * [[Developer FAQs]]
