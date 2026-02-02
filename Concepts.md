@@ -43,8 +43,14 @@ Every Payload sent to the Overlay has a name (`msgid` in the API calls). Plugins
 ## Plugins
 Any plugin other than the Overlay that sends Payloads to be displayed on-screen.
 
+## Plugin Defined Configurations
+Configurations made for a Plugin Group via an API call to `define_plugin_group`. These are stored in `overlay_groupings.json`. Only Plugin Developers need to worry about these configurations. 
+
 ## Plugin Groups
 A Plugin Group is a named grouping of Payloads as defined by Prefix Names
 
 ## Prefix Names
 Also known as `idPrefixGroup`, Prefix Names are the semantic part of the Payload Name. It is used to group like or related Payloads into a Plugin Group.
+
+## User (CMDR) Defined Configurations
+Additive configurations made by CMDRs using the in-game Overlay Controller. These configurations are stored in `overlay_groupings.user.json` and Plugin Developers won't need to worry about these typically.
