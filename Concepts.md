@@ -20,8 +20,8 @@ Plugin Groups exist to handle everything from automatic scaling of Payloads (esp
 
 ## How are Plugin Groups configured?
 First off, Plugin Groups is unique to EDMCModernOverlay. There is no concept of a Plugin Group with legacy Overlays. With EDMCModernOverlay there are two types of configurations you will want to be aware of:
-   1) Plugin defined configurations made by calling `define_plugin_group` at time of Plugin start-up
-   1) User (CMDR) defined configurations made at run time using the Overlay Controller
+   1) Plugin Defined Configurations made by calling `define_plugin_group` at time of Plugin start-up. These settings are set once by the Plugin developer. There are a few settings available via Plugin Defined Configurations that are not available to CMDRs (e.g. `marker_label_position`)
+   1) User (CMDR) Defined Configurations made at run time using the Overlay Controller. These settings allow for real time "in-game" configuration changes to overlays that are effectively added on to Plugin defined configurations.
 
 # Terms
 
