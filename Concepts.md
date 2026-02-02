@@ -36,3 +36,7 @@ Every Payload sent to the Overlay has a name. Plugins can then reference this na
 Any plugin other than the Overlay that sends Payloads to be displayed on-screen.
 
 ## Plugin Groups
+A Plugin Group is a named grouping of Payloads as defined by Prefix Names
+
+## Prefix Names
+Also known as `idPrefixGroup`, Prefix Names are the semantic part of the Payload Name. It is used to group like or related Payloads into a Plugin Group.
