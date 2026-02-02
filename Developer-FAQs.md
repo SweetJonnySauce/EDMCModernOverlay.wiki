@@ -17,6 +17,9 @@ For graphics (typically built using vectors), plugin groups are also needed to m
 ## Can I add my plugin group to `overlay_groupings.json` and submit it for a PR?
 You can, but I encourage you to implement it via `define_plugin_group` instead. That gives you total control over how your overlay is grouped.
 
+## Do I really need to define a plugin group?
+It depends, but it is a good practice. If you have simple payloads that only consist of text then you probably could get away with not having to define a plugin group. However, if you have something more complex like a vector image or are mixing text, shapes, and raw payloads you will need to define a plugin group so the overlay scales correctly.
+
 ## Where is the X/Y relative to my text string?
 The X/Y position is the upper left point of the text string.
 
