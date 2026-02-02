@@ -30,7 +30,7 @@ An EDMC plugin that handles the undifferentiated heavy lifting of displaying Pay
 An atomic message or shape that is sent to an Overlay to be displayed on screen. As of the writing of this wiki the types of Payloads available are text messages (`send_message`), rectangular shapes (`send_shape`), and vector images (`send_raw`)
 
 ## Payload Name
-Every Payload sent to the Overlay has a name. Plugins can then reference this name in subsequent Payloads to change what is being displayed or to clear the information being sent from the screen (either by sending a null string "" or a TTL of 0. EDMCModernOverlay provides advanced capabilities beyond what the legacy overlays provide by grouping like Payload Names. 
+Every Payload sent to the Overlay has a name (`msgid` in the API calls). Plugins can then reference this name in subsequent Payloads to change what is being displayed or to clear the information being sent from the screen (either by sending a null string "" or a TTL of 0. EDMCModernOverlay provides advanced capabilities beyond what the legacy overlays provide by grouping like Payload Names. 
 
 ## Plugins
 Any plugin other than the Overlay that sends Payloads to be displayed on-screen.
