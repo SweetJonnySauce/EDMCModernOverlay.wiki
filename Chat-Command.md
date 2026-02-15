@@ -13,6 +13,7 @@ You can launch the [Overlay Controller](https://github.com/SweetJonnySauce/EDMCM
 - `!ovr` - open the Overlay Controller
 - `!ovr 50%` - set overlay opacity to 50%
 - `!ovr t` - toggle the overlay on/off
+- `!ovr test` - sends a test overlay to the game screen
 
 ### Tips
 - If you use EDR (EDRecon), don't set the chat command to `!overlay`, it will conflict with EDR.
