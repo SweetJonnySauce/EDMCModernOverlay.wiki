@@ -28,3 +28,10 @@ See the FAQ "How come I don't see the plugin I installed in the Overlay Controll
 In short, no. It is something I want to be able to implement but would require the plugin to intercept keyboard and controller input globally. A core tenet of the plugin is to be cross-platform compatible and Wayland on Linux would block this behavior. It is possible that this may be implemented as an Experimental feature in the future (where I'm ok with not having cross platform compatibility).
 
 One work-around is to set an Elite Dangerous hotkey/keybind to enter chat mode in-game. In Elite Dangerous, go to Options > Controls > Ship Controls > Mode Switches > Quick Comm to set the hotkey/keybind. From there, for example, if you use a Quick Comm key of `x` then you could conceivably launch the controller using a keyboard macro that sends `x !ovr` that is bound to a key or control pad button.
+
+## Does EDMCModernOverlay support VR?
+Maybe? Sort of?
+
+In version 0.7.7 there is a windows-only experimental feature to run EDMCModernOverlay in standalone-mode. When checked, the overlay will appear as a separate app in your taskbar. In SteamVR, this should allow you to add the overlay as an application that can float in 3d space above the game window. 
+
+I am not certain how well this works. The feature was developed for another reason so this is a happy accident. If you try this out, I'd love to hear your results (and maybe some more details on how you got it working).
