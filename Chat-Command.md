@@ -5,6 +5,7 @@ You can launch the [Overlay Controller](https://github.com/SweetJonnySauce/EDMCM
 ### Arguments
 - **No args:** launches the overlay controller.
 - **Opacity:** a number `0–100` or percent form (e.g., `50`, `75%`) sets payload opacity.
+- **Test Overlay:** `test` sends a test overlay to the middle of the game window for 30 seconds
 - **Toggle:** a configurable alphanumeric argument (default `t`, case-insensitive, multi-character allowed) toggles opacity on/off.
 
 ### Examples
