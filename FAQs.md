@@ -32,6 +32,7 @@ One work-around is to set an Elite Dangerous hotkey/keybind to enter chat mode i
 ## Does EDMCModernOverlay support VR?
 Maybe? Sort of?
 
-In version 0.7.7 there is a windows-only experimental feature to run EDMCModernOverlay in standalone-mode. When checked, the overlay will appear as a separate app in your taskbar. In SteamVR, this should allow you to add the overlay as an application that can float in 3d space above the game window. 
+In SteamVR there is an option to add a floating window in the 3D space of any application that is already active and visible in the Taskbar. For example Discord, YouTube ... and now EDMCModernOverlay if the experimental feature for "Standalone Mode" is enabled.
+Standalone mode is available in 0.7.7 as a windows-only experimental feature. 
 
 I am not certain how well this works. The feature was developed for another reason so this is a happy accident. If you try this out, I'd love to hear your results (and maybe some more details on how you got it working).
