@@ -30,7 +30,7 @@ In short, no. It is something I want to be able to implement but would require t
 One work-around is to set an Elite Dangerous hotkey/keybind to enter chat mode in-game. In Elite Dangerous, go to Options > Controls > Ship Controls > Mode Switches > Quick Comm to set the hotkey/keybind. From there, for example, if you use a Quick Comm key of `x` then you could conceivably launch the controller using a keyboard macro that sends `x !ovr` that is bound to a key or control pad button.
 
 ## Does EDMCModernOverlay support VR?
-Maybe? Sort of?
+Maybe? Sort of? Yes!?!
 
 In SteamVR there is an option to add a floating window in the 3D space of any application that is already active and visible in the Taskbar. For example Discord, YouTube ... and now EDMCModernOverlay if the experimental feature for "Standalone Mode" is enabled.
 Standalone mode is available in 0.7.7 as a windows-only experimental feature. 
