@@ -59,9 +59,9 @@ overlay.send_raw({
 | `text` | string | Optional. Marker label text. |
 | `size` | enum | Optional. Marker label size preset: `small`, `normal`, `large`, `huge`. Applies only when `text` is present. |
 
-> ⚠️ **Caution:** `size` for marker text is not backwards compatible with legacy overlays such as EDMCOverlay
-
 Vector payloads must contain at least two points, or a single point that has `marker` or `text`. Otherwise the payload is dropped.
+
+> ⚠️ **Caution:** `size` for marker text is not backwards compatible with legacy overlays such as EDMCOverlay. Make sure the CMDR is using EDMCModernOverlay before sending payloads with this keyword argument.
 
 ## Coordinate system
 
