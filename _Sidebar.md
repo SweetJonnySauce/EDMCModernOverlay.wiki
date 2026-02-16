@@ -19,6 +19,7 @@
 * [[APIs]]
     * [[send_message API]]
     * [[send_raw API]]
+    * [[send_shape API]]
     * [[define_plugin_group API]]
 * [[Advanced]]
     * [[Advanced FAQs]]
