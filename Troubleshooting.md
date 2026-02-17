@@ -1,4 +1,6 @@
 
+A very common issue is that the "
+
 Below are some basic troubleshooting steps if you can't get the overlay to work. If you can answer "Yes" to the question, move on to the next one. Otherwise, follow the remediation step.
 
 | Troubleshooting Step | Remediation | 
