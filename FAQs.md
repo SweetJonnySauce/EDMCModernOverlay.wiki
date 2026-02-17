@@ -35,4 +35,6 @@ Maybe? Sort of? Yes!?!
 In SteamVR there is an option to add a floating window in the 3D space of any application that is already active and visible in the Taskbar. For example Discord, YouTube ... and now EDMCModernOverlay if the experimental feature for "Standalone Mode" is enabled.
 Standalone mode is available in 0.7.7 as a windows-only experimental feature. 
 
+To enable this feature, install EDMCModernOverlay on a Windows PC, open up EDMC Settings and navigate to the EDMCModernOverlay settings tab. On that page, go to "Experimental" and check the box to "Run overlay in standalone-mode (Windows Only)". No restart required and you should now see the overlay as a separate icon on your task bar. 
+
 I am not certain how well this works. The feature was developed for another reason so this is a happy accident. If you try this out, I'd love to hear your results (and maybe some more details on how you got it working).
