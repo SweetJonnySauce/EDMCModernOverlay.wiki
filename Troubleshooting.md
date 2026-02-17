@@ -1,5 +1,5 @@
 
-A very, VERY, common issue is **"I've installed the overlay but nothing is showing"**. This is often attributed to the CMDR installing the overlay, with no other plugins are installed or they aren't configured to use the overlay. EDMC nor EDMCModernOverlay show anything in the game window by default. If you're here and are having the same issue **you will need another plugin with overlay capabilities**.
+A very, VERY, common issue is **"I've installed the overlay but nothing is showing"**. This is often attributed to the CMDR installing the overlay, with no other plugins installed or configured to use the overlay. EDMC nor EDMCModernOverlay show anything in the game window by default. If you're here and are having the same issue **you will need another plugin with overlay capabilities**.
 
 Below are some basic troubleshooting steps if you can't get the overlay to work. If you can answer "Yes" to the question, move on to the next one. Otherwise, follow the remediation step.
 
