@@ -38,3 +38,7 @@ Standalone mode is available in 0.7.7 as a windows-only experimental feature.
 To enable this feature, install EDMCModernOverlay on a Windows PC, open up EDMC Settings and navigate to the EDMCModernOverlay settings tab. On that page, go to "Experimental" and check the box to "Run overlay in standalone-mode (Windows Only)". No restart required and you should now see the overlay as a separate icon on your task bar. 
 
 I am not certain how well this works. The feature was developed for another reason so this is a happy accident. If you try this out, I'd love to hear your results (and maybe some more details on how you got it working).
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f9e40a0f-4b64-4c6f-bcb6-7be6384c6e69" />
+
+<img width="766" height="629" alt="image" src="https://github.com/user-attachments/assets/f6a2f6b2-022f-46bd-b677-3b81523e0ff7" />
