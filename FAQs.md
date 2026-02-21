@@ -39,6 +39,6 @@ To enable this feature, install EDMCModernOverlay on a Windows PC, open up EDMC 
 
 I am not certain how well this works. The feature was developed for another reason so this is a happy accident. If you try this out, I'd love to hear your results (and maybe some more details on how you got it working).
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f9e40a0f-4b64-4c6f-bcb6-7be6384c6e69" />
+<img width="681" height="481" alt="image" src="https://github.com/user-attachments/assets/349f12e5-45f2-4ac1-976d-316d27872612" />
 
 <img width="766" height="629" alt="image" src="https://github.com/user-attachments/assets/f6a2f6b2-022f-46bd-b677-3b81523e0ff7" />
