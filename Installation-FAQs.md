@@ -65,5 +65,5 @@ Running the plugin via Flatpak EDMC requires a user permission to be added to en
   ```
   The auto-detection prioritises `EDMC_OVERLAY_HOST_PYTHON`; otherwise it falls back to `overlay_client/.venv/bin/python`.
 
-## ⚠️ Breaking upgrade notice:*
+## ⚠️ Breaking upgrade notice:
 Modern Overlay as of 0.7.4 now installs into the `EDMCModernOverlay/` directory. Running the installer will disable any existing `EDMC-ModernOverlay/` folder by renaming it to `EDMC-ModernOverlay.disabled`, `EDMC-ModernOverlay.1.disabled`, etc. Settings are **not** migrated automatically; keep the disabled folder if you need to roll back.
