@@ -6,6 +6,9 @@ Modern Overlay as of 0.7.4 now installs into the `EDMCModernOverlay/` directory.
 All installations require the overlay client to have its own python environment. This is required for PyQt support. The installations will automatically build the environment for you. In the case of upgrades, you can chose rebuild the python environment or skip it.
 
 ## I'm on Windows and I'm getting a `System Python 3.10+ check failed` error. Why?
+
+> 🔥🔥🔥Note: As of release [0.7.7 Hotfix #2](https://github.com/SweetJonnySauce/EDMCModernOverlay/releases/tag/0.7.7-hotfix-2), the Windows .exe installer now downloads Python (with your permission) if it can't find or access a suitable version.🔥🔥🔥
+
 EDMC Modern Overlay requires Python 3.10 or greater and the Windows installer was not able to validate that it has access to this dependency. You can check what version you're running by following these steps:
 1. Hit Win+R
 1. Type `cmd` and hit Enter
