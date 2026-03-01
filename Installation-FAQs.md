@@ -65,5 +65,8 @@ Running the plugin via Flatpak EDMC requires a user permission to be added to en
   ```
   The auto-detection prioritises `EDMC_OVERLAY_HOST_PYTHON`; otherwise it falls back to `overlay_client/.venv/bin/python`.
 
+## The overlay becomes crunchy/difficult to read on Proton
+A CMDR using the Windows version of EDMCModernOverlay within Proton reported heavy distortion of the overlay (reported on <https://github.com/SweetJonnySauce/EDMCModernOverlay/issues/169>). Their solution was to use Proton Experimental when they launch Elite Dangerous.
+
 ## ⚠️ Breaking upgrade notice:
 Modern Overlay as of 0.7.4 now installs into the `EDMCModernOverlay/` directory. Running the installer will disable any existing `EDMC-ModernOverlay/` folder by renaming it to `EDMC-ModernOverlay.disabled`, `EDMC-ModernOverlay.1.disabled`, etc. Settings are **not** migrated automatically; keep the disabled folder if you need to roll back.
