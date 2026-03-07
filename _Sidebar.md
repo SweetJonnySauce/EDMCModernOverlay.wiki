@@ -5,6 +5,7 @@
     * [[Upgrading]]
 * [[Usage]]
     * [[Overlay Controller]]
+    * [[Overlay Actions]]
     * [[Chat Command]]
     * [[Changing Fonts]]
 * [[FAQs]]
