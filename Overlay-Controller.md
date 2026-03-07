@@ -13,4 +13,4 @@ A preview window can be expanded with the right arrow (when a widget is not in f
 
 Make sure to read the [FAQs](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/FAQs) on the Overlay Controller if you're encountering issues like the Plugin Group not showing up.
 
-<img width="1211" height="809" alt="image" src="https://github.com/user-attachments/assets/5f413888-3c4b-475a-b7e4-0c5dcd470e90" />
+<img width="605" height="405" alt="image" src="https://github.com/user-attachments/assets/5f413888-3c4b-475a-b7e4-0c5dcd470e90" />
