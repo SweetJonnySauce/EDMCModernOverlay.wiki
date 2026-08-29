@@ -154,7 +154,7 @@ overlay.send_shape(
 
 ```python
 overlay.send_shape(
-    id="myplugin-radius",
+    shapeid="myplugin-radius",
     shape="circle",
     color="#80d0ff",
     fill="none",
