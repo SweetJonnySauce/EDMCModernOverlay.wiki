@@ -113,6 +113,7 @@ overlay.send_raw({
 })
 ```
 ### Example 3: Circle
+>⚠️ Note: circle shapes are not backwards compatible - See [Developer FAQ](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/Developer-FAQs#i-use-send_shapecircle-how-come-some-cmdrs-cannot-see-them-on-their-overlay)
 
 ```python
 from EDMCOverlay import edmcoverlay
