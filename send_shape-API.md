@@ -88,7 +88,7 @@ The circle form wraps and publishes this legacy payload:
 
 | Field | Type | Notes |
 |-------|------|-------|
-| `id` | string | Required. Stable identifier used for updates, grouping, and clears. Prefix matching is case-insensitive. |
+| `shapeid` | string | Required. Stable identifier used for updates, grouping, and clears. Prefix matching is case-insensitive. |
 | `shape` | string | Required. Use `rect` or `circle`. <br>⚠️ **Note:** circle shapes are not backwards compatible - See [Developer FAQ](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/Developer-FAQs#i-use-send_shapecircle-how-come-some-cmdrs-cannot-see-them-on-their-overlay)|
 | `color` | string | Required. Border color. Named color or `#RRGGBB`/`#AARRGGBB`. |
 | `fill` | string | Required. Fill color. Named color or `#RRGGBB`/`#AARRGGBB`. Empty or `"none"` renders transparent. |
