@@ -54,7 +54,7 @@ For a circle,  use named arguments for parameters, do not rely on positional. A 
 
 ```python
 overlay.send_shape(
-    id="my-circle",
+    shapeid="my-circle",
     shape="circle",
     color="#80d0ff",
     fill="none",
