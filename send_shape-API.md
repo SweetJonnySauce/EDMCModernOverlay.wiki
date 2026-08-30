@@ -1,104 +1,69 @@
-`send_shape` is the legacy helper for drawing rectangles on the Overlay. It is part of the `EDMCOverlay.edmcoverlay.Overlay` compatibility layer and emits a `LegacyOverlay` shape payload. Coordinates use the legacy 1280x960 virtual canvas; the overlay client scales them to the current window size. `send_shape` also supports drawing circles in EDMCModernOverlay as of version 0.9.2. 
->⚠️ **Note:** circle shapes are not backwards compatible - See [Developer FAQ](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/Developer-FAQs#i-use-send_shapecircle-how-come-some-cmdrs-cannot-see-them-on-their-overlay)
+`send_raw` is the lowest-level helper for emitting legacy payloads. It lives in the `EDMCOverlay.edmcoverlay.Overlay` compatibility layer and normalizes a raw dict into a `LegacyOverlay` message, shape, clear, or raw payload. Coordinates use the legacy 1280x960 virtual canvas; the overlay client scales them to the current window size.
 
-This document covers the payload shape, defaults, and common usage patterns for `send_shape`.
+This document covers the payload shape, defaults, and common usage patterns for `send_raw`.
 
-# API signature
-
-## Rectangle
-
-The positional rectangle signature remains supported:
+## API signature
 
 ```python
 from EDMCOverlay import edmcoverlay
 
 overlay = edmcoverlay.Overlay()
-overlay.send_shape(
-    shapeid,  # stable string id for updates and grouping
-    shape,    # shape name (use "rect")
-    color,    # border color (named or #RRGGBB/#AARRGGBB)
-    fill,     # fill color (named or #RRGGBB/#AARRGGBB)
-    x,        # left edge in 1280x960
-    y,        # top edge in 1280x960
-    w,        # width in 1280x960
-    h,        # height in 1280x960
-    ttl,      # seconds; 0 means persistent
-)
+overlay.send_raw({
+    "id": "my-raw-id",
+    "text": "Hello CMDR",
+    "color": "#80d0ff",
+    "x": 40,
+    "y": 40,
+    "ttl": 6,
+})
 ```
 
-To request an explicit rectangle border width, use keyword arguments and add
-`thickness` (see compatibility note below). Omitting it leaves the legacy rectangle payload unchanged and lets
-the client keep its configured `legacy_rect` border width:
+`send_raw` requires a dict and raises `TypeError` if you pass anything else.
 
-```python
-overlay.send_shape(
-    "myplugin-box",
-    "rect",
-    color="#80d0ff",
-    fill="none",
-    x=100,
-    y=100,
-    w=200,
-    h=80,
-    thickness=2,
-    ttl=5,
-)
-```
->⚠️ **Note:** `thickness` is an EDMCModernOverlay extension and is not backwards compatible. The original [`inorton/EDMCOverlay`](https://github.com/inorton/EDMCOverlay) `send_shape` helper has a fixed positional signature and does not accept this keyword; passing `thickness=` raises `TypeError`, rather than being ignored. Plugins that also support the original overlay must omit `thickness` or branch after detecting EDMCModernOverlay.
+## Normalization order
 
-## Circle
+`send_raw` inspects the payload in this order:
 
->⚠️ **Note:** circle shapes are not backwards compatible - See [Developer FAQ](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/Developer-FAQs#i-use-send_shapecircle-how-come-some-cmdrs-cannot-see-them-on-their-overlay)
+1. If `command` is present, handle it and return (`exit` clears all; `noop` does nothing).
+2. If `text` is non-empty, emit a **message** payload (ignores `shape`/`vector`).
+3. If `shape` is present, emit a **shape** payload.
+4. If `ttl <= 0` and `id` is present, emit a **legacy_clear** payload.
+5. If the payload is `id`-only, emit a **legacy_clear** payload.
+6. If `text == ""` and `id` is present, emit a **message** payload with empty text (clear-by-id).
+7. Otherwise emit a **raw** payload that is stored for future handling.
 
-For a circle,  use named arguments for parameters, do not rely on positional. A circle has a center (`x`, `y`), not a top-left corner, requires `radius`, and does not send `w` or `h`:
-
-```python
-overlay.send_shape(
-    shapeid="my-circle",
-    shape="circle",
-    color="#80d0ff",
-    fill="none",
-    x=100,
-    y=100,
-    radius=50,
-    thickness=2,
-    ttl=5,
-)
-```
-
-The circle form wraps and publishes this legacy payload:
-
-```json
-{
-  "event": "LegacyOverlay",
-  "type": "shape",
-  "shape": "circle",
-  "id": "myplugin-radius",
-  "color": "#80d0ff",
-  "fill": "#1a1a1acc",
-  "x": 100,
-  "y": 100,
-  "radius": 50,
-  "thickness": 2,
-  "ttl": 5
-}
-```
-
-## Field reference
+## Field reference (top-level)
 
 | Field | Type | Notes |
 |-------|------|-------|
-| `shapeid` | string | Required. Stable identifier used for updates, grouping, and clears. Prefix matching is case-insensitive. |
-| `shape` | string | Required. Use `rect` or `circle`. <br>⚠️ **Note:** circle shapes are not backwards compatible - See [Developer FAQ](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/Developer-FAQs#i-use-send_shapecircle-how-come-some-cmdrs-cannot-see-them-on-their-overlay)|
-| `color` | string | Required. Border color. Named color or `#RRGGBB`/`#AARRGGBB`. |
-| `fill` | string | Required. Fill color. Named color or `#RRGGBB`/`#AARRGGBB`. Empty or `"none"` renders transparent. |
-| `x` / `y` | integer | Required. Rectangle: top-left corner. Circle: center, both in the 1280x960 legacy canvas. |
-| `w` / `h` | integer | Required for `rect` only. Width/height in the 1280x960 legacy canvas. Do not send these for `circle`. |
-| `radius` | integer | Required and strictly positive for `circle`; the circle radius in legacy-canvas units. |
-| `thickness` | integer | Required and strictly positive for `circle`; optional and strictly positive for `rect`. When supplied, it is a legacy-canvas border width that scales with the shape. When omitted for `rect`, no field is sent and the existing client-controlled rectangle width is preserved. <br>⚠️ **Note:** `thickness` is not backwards compatible|
-| `ttl` | integer | Required. Seconds before expiry. `0` (or any value <= 0) makes the shape persistent. |
+| `id` | string | Recommended. Stable identifier used for updates, grouping, and clears. Prefix matching is case-insensitive. |
+| `text` | string | Optional. Non-empty makes this a message. Empty string clears a message by `id`. |
+| `color` | string | Optional. Named color or `#RRGGBB`/`#AARRGGBB`. Defaults to `white` for messages/shapes. |
+| `size` | enum | Optional. Message size preset: `small`, `normal`, `large`, or `huge` (case-insensitive). Defaults to `normal`. **Note:** top-level `size` applies to messages only. |
+| `x` / `y` | integer | Optional. `rect` uses a top-left corner; `circle` uses a center, both in the 1280x960 legacy canvas. |
+| `ttl` | integer | Optional. Seconds before expiry. `0` (or any value <= 0) makes the payload persistent. Default is `4`. |
+| `shape` | string | Optional. Shape name (e.g., `rect`, `circle`, `vect`). |
+| `fill` | string | Optional. Fill color for `rect` or `circle`; empty or `"none"` is transparent. |
+| `w` / `h` | integer | Optional. Width/height for `shape="rect"`. |
+| `radius` | integer | Required, strictly positive radius for `shape="circle"`. |
+| `thickness` | integer | Optional, strictly positive border width for `shape="circle"` and `shape="rect"`. An explicit value is a logical Qt-pixel width. Omitting it for either shape preserves the existing client-controlled `legacy_rect` default. |
+| `vector` | array | Optional. Vector points for `shape="vect"`. |
+| `plugin` | string | Optional. Source plugin label for attribution/grouping. |
+| `command` | string | Optional. `exit` clears all; `noop` does nothing; other values are ignored. |
 
-If you need vector shapes (`shape="vect"`), use `send_raw` and include a `vector` list. `send_shape` does not accept vector points.
+### Vector point fields (`shape="vect"`)
+
+| Field | Type | Notes |
+|-------|------|-------|
+| `x` / `y` | integer | Required. Point coordinate in legacy canvas. |
+| `color` | string | Optional. Marker/text color for this point. |
+| `marker` | string | Optional. `circle` or `cross`. |
+| `text` | string | Optional. Marker label text. |
+| `size` | enum | Optional. Marker label size preset: `small`, `normal`, `large`, `huge`. Applies only when `text` is present. |
+
+Vector payloads must contain at least two points, or a single point that has `marker` or `text`. Otherwise the payload is dropped.
+
+> ⚠️ **Caution:** `size` for marker text is not backwards compatible with legacy overlays such as EDMCOverlay. Make sure the CMDR is using EDMCModernOverlay before sending payloads with this keyword argument.
 
 ## Coordinate system
 
@@ -108,76 +73,115 @@ Legacy payloads always target a 1280x960 virtual canvas. Modern Overlay remaps t
 - `x=640` is the horizontal midpoint.
 - `x=1280, y=960` is the bottom-right.
 
-If you need a shape to follow a group anchor or justification, pair your IDs with `define_plugin_group` and anchor that prefix (see [`define_plugin_group-API`](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/define_plugin_group-API)).
+If you need a payload to follow a group anchor or justification, pair your IDs with `define_plugin_group` and anchor that prefix (see [`define_plugin_group-API`](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/define_plugin_group-API)).
 
 ## Examples
 
-### Example 1: Simple rectangle
+### Example 1: Message (same as `send_message`)
 
 ```python
 from EDMCOverlay import edmcoverlay
 
 overlay = edmcoverlay.Overlay()
-overlay.send_shape(
-    "myplugin-rect",
-    "rect",
-    "#80d0ff",
-    "#00000000",  # transparent fill
-    40,
-    40,
-    200,
-    60,
-    4,
-)
+overlay.send_raw({
+    "id": "myplugin-status",
+    "text": "Docking granted",
+    "color": "#80d0ff",
+    "x": 40,
+    "y": 40,
+    "ttl": 4,
+    "size": "normal",
+})
 ```
 
-### Example 2: Filled banner block
+### Example 2: Rectangle
 
 ```python
 from EDMCOverlay import edmcoverlay
 
 overlay = edmcoverlay.Overlay()
-overlay.send_shape(
-    "myplugin-banner-bg",
-    "rect",
-    "#ffd27f",
-    "#1a1a1acc",
-    20,
-    20,
-    400,
-    90,
-    0,  # persistent until cleared
-)
+overlay.send_raw({
+    "id": "myplugin-rect",
+    "shape": "rect",
+    "color": "#ff9c6b",
+    "fill": "#1a1a1acc",
+    "x": 50,
+    "y": 50,
+    "w": 300,
+    "h": 80,
+    "ttl": 6,
+})
 ```
-
-### Example 3: Circle with transparent fill
+### Example 3: Circle
+>⚠️ Note: circle shapes are not backwards compatible - See [Developer FAQ](https://github.com/SweetJonnySauce/EDMCModernOverlay/wiki/Developer-FAQs#i-use-send_shapecircle-how-come-some-cmdrs-cannot-see-them-on-their-overlay)
 
 ```python
-overlay.send_shape(
-    shapeid="myplugin-radius",
-    shape="circle",
-    color="#80d0ff",
-    fill="none",
-    x=100,
-    y=100,
-    radius=50,
-    thickness=2,
-    ttl=5,
-)
+from EDMCOverlay import edmcoverlay
+
+overlay = edmcoverlay.Overlay()
+overlay.send_raw({
+    "id": "legacy-circle-1",
+    "shape": "circle",
+    "color": "#80d0ff",
+    "fill": "#1a1a1acc",
+    "x": 100,
+    "y": 200,
+    "radius": 50,
+    "thickness": 2,
+    "ttl": 7,
+    "plugin": "CirclePlugin",
+})
 ```
+
+Raw/TCP normalization retains supported shape thickness fields for the client.
+It does not make the geometry decision: the client warns and drops a missing,
+non-numeric, zero, or negative circle `radius`, or an explicitly supplied
+non-numeric, zero, or negative thickness for either shape, before that payload
+can replace a visible same-ID shape. Omitted thickness uses the existing
+client-controlled `legacy_rect` default.
+
+### Example 4: Vector with marker label size
+
+```python
+from EDMCOverlay import edmcoverlay
+
+overlay = edmcoverlay.Overlay()
+overlay.send_raw({
+    "id": "myplugin-vector",
+    "shape": "vect",
+    "ttl": 10,
+    "vector": [
+        {"x": 100, "y": 100},
+        {"x": 200, "y": 160, "marker": "circle", "text": "Target", "size": "small"},
+    ],
+})
+```
+
+### Example 5: Clear by ID
+
+```python
+from EDMCOverlay import edmcoverlay
+
+overlay = edmcoverlay.Overlay()
+overlay.send_raw({
+    "id": "myplugin-status",
+    "text": "",
+})
+```
+
+Clears are resolved by `id`; other fields are ignored when `text` is empty.
 
 ## Runtime behavior
 
-- Shapes with the same `id` replace the existing entry and refresh the TTL.
-- Clear a shape by its stable `id` using the existing raw clear-by-ID behavior.
-- `fill` is transparent when empty or `"none"`; `color` requests the circle or rectangle border colour.
-- Explicit thickness is resolved after the viewport/group transform: it is scaled,
-  rounded, and clamped to at least one physical pixel. This applies to both
-  supported shapes.
-- Circle `radius` and `thickness`, and an explicitly supplied rectangle
-  `thickness`, must be numeric and strictly positive. Invalid geometry is warned
-  about and dropped by the client before it can replace a visible same-ID shape.
-- `rect` and `circle` are supported by `send_shape`; use `send_raw` for vectors.
+- Messages with the same `id` replace the existing entry and refresh the TTL.
+- Empty `text` removes the message immediately.
+- A `shape="circle"` uses center `x`/`y`, a positive `radius`, the requested `color` border, and an optional transparent `fill`. Its `thickness` is optional. It is a shape primitive, not a `marker: "circle"` vector point.
+- Explicit circle and rectangle `thickness` are logical Qt-pixel widths; the
+  renderer rounds and clamps them to at least one pixel without viewport/group
+  scaling. Omitted thickness for either shape keeps the current
+  client-controlled `legacy_rect` width.
+- Vector payloads with insufficient points are dropped (unless a single point has `marker` or `text`).
+- Size presets are derived from the overlay font settings; adjust the "Font Step" and base font size in preferences to tune `small`/`large`/`huge`.
 - Plugin ownership is inferred from `id` prefixes (case-insensitive). If your payloads do not include a `plugin` field, add prefixes via `define_plugin_group` so the overlay can attribute payloads correctly.
 
 ## Debugging
